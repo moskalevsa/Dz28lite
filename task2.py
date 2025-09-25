@@ -1,4 +1,4 @@
-from task1 import session
+
 from user import User
 from database import Base, engine
 from sqlalchemy.orm import sessionmaker
