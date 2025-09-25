@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4272e899-1672-4796-bd10-c83e4d6cf20c" name="Список изменений" comment="Созданный репозиторий">
+      <change afterPath="$PROJECT_DIR$/.gigaide/gigaide.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Dz28lite.iml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="32vEIqkdy0StDTaV9F1XULGrpiL" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.book.executor": "Run",
+    "Python.database.executor": "Run",
+    "Python.order.executor": "Run",
+    "Python.repository.executor": "Run",
+    "Python.task1.executor": "Run",
+    "Python.task2.executor": "Run",
+    "Python.task4.executor": "Run",
+    "Python.user.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="уровень приложения" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Задача по умолчанию">
+      <changelist id="4272e899-1672-4796-bd10-c83e4d6cf20c" name="Список изменений" comment="" />
+      <created>1758292590113</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1758292590113</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Определение базы данных">
+      <option name="closed" value="true" />
+      <created>1758797167566</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1758797167566</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Таыл 3 Версия order после изменения">
+      <option name="closed" value="true" />
+      <created>1758797265213</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1758797265213</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Модель пользователя.">
+      <option name="closed" value="true" />
+      <created>1758797326926</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1758797326926</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Зфполнение пользователей">
+      <option name="closed" value="true" />
+      <created>1758797392554</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1758797392554</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Зфполнение пользователей">
+      <option name="closed" value="true" />
+      <created>1758797404328</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1758797404328</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Модель автора и книги">
+      <option name="closed" value="true" />
+      <created>1758797500939</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1758797500939</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Вывод по задаче 1">
+      <option name="closed" value="true" />
+      <created>1758797565421</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1758797565421</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Вывод по задаче 2">
+      <option name="closed" value="true" />
+      <created>1758797579753</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1758797579753</updated>
+    </task>
+    <task id="LOCAL-00009" summary="Вывод по задаче 3 создание заказа">
+      <option name="closed" value="true" />
+      <created>1758797613212</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1758797613212</updated>
+    </task>
+    <task id="LOCAL-00010" summary="Вывод по задаче 3 изменение заказа">
+      <option name="closed" value="true" />
+      <created>1758797640643</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1758797640643</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Вывод по задаче 3 откат заказа">
+      <option name="closed" value="true" />
+      <created>1758797664059</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1758797664059</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Вывод по задаче 4">
+      <option name="closed" value="true" />
+      <created>1758803358781</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1758803358781</updated>
+    </task>
+    <task id="LOCAL-00013" summary="Последняя редакция">
+      <option name="closed" value="true" />
+      <created>1758803444813</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1758803444813</updated>
+    </task>
+    <task id="LOCAL-00014" summary="Проверка репозитория">
+      <option name="closed" value="true" />
+      <created>1758803506407</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1758803506407</updated>
+    </task>
+    <task id="LOCAL-00015" summary="Созданный репозиторий">
+      <option name="closed" value="true" />
+      <created>1758803540053</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1758803540053</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Определение базы данных" />
+    <MESSAGE value="Таыл 3 Версия order после изменения" />
+    <MESSAGE value="Модель пользователя." />
+    <MESSAGE value="Зфполнение пользователей" />
+    <MESSAGE value="Модель автора и книги" />
+    <MESSAGE value="Вывод по задаче 1" />
+    <MESSAGE value="Вывод по задаче 2" />
+    <MESSAGE value="Вывод по задаче 3 создание заказа" />
+    <MESSAGE value="Вывод по задаче 3 изменение заказа" />
+    <MESSAGE value="Вывод по задаче 3 откат заказа" />
+    <MESSAGE value="Вывод по задаче 4" />
+    <MESSAGE value="Последняя редакция" />
+    <MESSAGE value="Проверка репозитория" />
+    <MESSAGE value="Созданный репозиторий" />
+    <option name="LAST_COMMIT_MESSAGE" value="Созданный репозиторий" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/task1.py</url>
+          <line>2</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
