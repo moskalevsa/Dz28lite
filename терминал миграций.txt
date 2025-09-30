@@ -1,0 +1,5 @@
+(lesson28lite) PS D:\AI_proects\Proects_pyton\lesson28lite\Dz28lite> alembic downgrade -1
+(lesson28lite) PS D:\AI_proects\Proects_pyton\lesson28lite\Dz28lite> alembic revision --autogenerate -m "Добавление цены"
+Generating D:\AI_proects\Proects_pyton\lesson28lite\Dz28lite\alembic\versions\9ae5968a81b2_добавление_цены.py ...  done
+(lesson28lite) PS D:\AI_proects\Proects_pyton\lesson28lite\Dz28lite> alembic downgrade -1                                
+(lesson28lite) PS D:\AI_proects\Proects_pyton\lesson28lite\Dz28lite> 

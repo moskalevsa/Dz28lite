@@ -1,4 +1,4 @@
-# Task 4 миграции
+# Task 3 миграции
 
 from database import Base, engine
 from sqlalchemy import Column, Integer, String, DATETIME
