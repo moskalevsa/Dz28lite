@@ -1,7 +1,6 @@
-from sqlalchemy import Column, Integer, String
 from database import Base, engine
 from sqlalchemy import Column, Integer, String, ForeignKey
-from sqlalchemy.orm import sessionmaker, declarative_base, relationship
+from sqlalchemy.orm import declarative_base, relationship
 
 
 class Author(Base):
